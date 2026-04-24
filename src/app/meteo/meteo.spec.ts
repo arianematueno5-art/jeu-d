@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Service } from './service';
+import { Meteo } from './meteo';
 
-describe('Service', () => {
-  let component: Service;
-  let fixture: ComponentFixture<Service>;
+describe('Meteo', () => {
+  let component: Meteo;
+  let fixture: ComponentFixture<Meteo>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Service],
+      imports: [Meteo],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Service);
+    fixture = TestBed.createComponent(Meteo);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

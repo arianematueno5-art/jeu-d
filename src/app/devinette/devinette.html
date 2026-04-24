@@ -1,0 +1,18 @@
+<div class=" bg-black p-10  rounded">
+  <h2 class="text-white flex justify-center font-bold">Jeu de devinette</h2>
+    <input
+      type="number"
+      [(ngModel)]="tentative"
+      placeholder="Devinez un nombre entre 1 et 100"
+      class="w-full p-4 mt-4 rounded bg-amber-100 text-black mb-3" />
+
+<button (click)="deviner()"
+class="bg-blue-500 px-4 py-2 mt-4 rounded text-white">
+Deviner</button>
+
+
+
+<p class="mt-5 f text-white">{{ message }}</p>
+<p class="text-white p-2 ">Essais restants: {{ essaisRestants }}</p>
+</div>
+
